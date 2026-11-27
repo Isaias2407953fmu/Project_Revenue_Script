@@ -1,39 +1,6 @@
 # ReceitaScript
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Isaias2407953fmu/receitascript-compilador/blob/main/ReceitaScript_Completo.ipynb)
-
 Projeto prático final de Compiladores: **o compilador do meu domínio**.
-
-O domínio escolhido foi **receitas de cozinha**. Em vez de guardar a receita como texto solto, ela é escrita numa linguagem pequena, a **ReceitaScript**, e o compilador faz três coisas:
-
-1. **Valida** a receita: ingrediente que não existe, unidade inventada, forno a 900 °C.
-2. **Gera código Python** que escala as porções e calcula tempo total e calorias por porção.
-3. **Gera a receita formatada** em Markdown, pronta para ler ou imprimir.
-
-## Estrutura
-
-```
-receitascript-compilador/
-├── README.md                     ← você está aqui
-└── ReceitaScript_Completo.ipynb  ← o notebook que roda do início ao fim
-```
-
-## Como rodar
-
-**Opção 1: Google Colab (sem instalar nada).** Clique no botão "Abrir no Colab" lá em cima e use *Ambiente de execução → Executar tudo*.
-
-**Opção 2: local.** É preciso Python 3.10 ou mais novo e Jupyter:
-
-```bash
-git clone https://github.com/Isaias2407953fmu/Project_Revenue_Script
-.git
-cd receitascript-compilador
-pip install notebook
-jupyter notebook Project_Revenue_Script
-.ipynb
-```
-
-O notebook só usa a biblioteca padrão do Python (e o `IPython.display`, que já vem com o Jupyter). Não há nada para instalar além disso.
 
 ## A linguagem
 
