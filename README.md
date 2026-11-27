@@ -1,1 +1,1 @@
-# receitas
+# receitascript
