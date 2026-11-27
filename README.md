@@ -25,7 +25,8 @@ receitascript-compilador/
 **Opção 2: local.** É preciso Python 3.10 ou mais novo e Jupyter:
 
 ```bash
-git clone https://github.com/Isaias2407953fmu/receitascript-compilador.git
+git clone https://github.com/Isaias2407953fmu/Project_Revenue_Script
+.git
 cd receitascript-compilador
 pip install notebook
 jupyter notebook ReceitaScript_Completo.ipynb
