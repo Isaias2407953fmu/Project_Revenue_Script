@@ -1,6 +1,6 @@
 Isaías Inocêncio dos Santos
 
-RA:2407953
+2407953
 
 # receitascript-compilador
 
