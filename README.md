@@ -99,10 +99,10 @@ texto ─► léxico ─► sintático ─► semântico ─► geração ─┬
 Os erros dizem a fase, a linha e a coluna:
 
 ```
-▶ Semântico: ingrediente com erro de digitação
+Semântico: ingrediente com erro de digitação
    ✖ [semântico] linha 4, coluna 5: o passo usa 'farina', que não foi declarado em 'Teste'. Você quis dizer 'farinha'?
 
-▶ Semântico: forno a 900 °C
+Semântico: forno a 900 °C
    ✖ [semântico] linha 4, coluna 5: forno a 900 °C não é razoável (esperado entre 50 e 300)
 ```
 
@@ -126,7 +126,7 @@ E a receita formatada (backend Markdown):
 > - …
 >
 > 1. Bata no liquidificador a cenoura, o óleo e os ovos *(usa: cenoura, óleo, ovo)*
-> 2. Misture com o açúcar e a farinha *(usa: açúcar, farinha · ⏱ 5min)*
+> 2. Misture com o açúcar e a farinha *(usa: açúcar, farinha · 5min)*
 > 3. …
 
 ## Testes
