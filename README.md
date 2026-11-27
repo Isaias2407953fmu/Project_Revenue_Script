@@ -1,4 +1,4 @@
-# 🍳 ReceitaScript
+# ReceitaScript
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Isaias2407953fmu/receitascript-compilador/blob/main/ReceitaScript_Completo.ipynb)
 
@@ -117,7 +117,7 @@ bolo(porcoes=16)["ingredientes"] # farinha: 2.5 → 5.0 xícaras
 
 E a receita formatada (backend Markdown):
 
-> ### 🍽️ Bolo de Cenoura
+> ### Bolo de Cenoura
 > **Rende:** 8 porções · **Tempo total:** 1h · **Calorias:** ~477 kcal por porção
 >
 > - 3 unidades de cenoura
