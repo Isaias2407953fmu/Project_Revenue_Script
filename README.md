@@ -1,4 +1,3 @@
-Isaías Inocêncio dos Santos
 
 # receitascript-compilador
 
