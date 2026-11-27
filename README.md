@@ -6,7 +6,7 @@ git config user.email "@Isaias2407953fmu"
 
 git commit --amend --reset-author --no-edit
 
-git remote add origin https://github.com/Isaias2407953fmu/receitascript-compilador.git
+git remote add origin https://github.com/Isaias2407953fmu/Project_Revenue_Script.git
 
 git push -u origin main
 
