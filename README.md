@@ -1,1 +1,1 @@
-# receitascript
+# receitascript-compilador
