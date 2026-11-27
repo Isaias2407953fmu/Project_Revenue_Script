@@ -29,7 +29,8 @@ git clone https://github.com/Isaias2407953fmu/Project_Revenue_Script
 .git
 cd receitascript-compilador
 pip install notebook
-jupyter notebook ReceitaScript_Completo.ipynb
+jupyter notebook Project_Revenue_Script
+.ipynb
 ```
 
 O notebook só usa a biblioteca padrão do Python (e o `IPython.display`, que já vem com o Jupyter). Não há nada para instalar além disso.
