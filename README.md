@@ -1,3 +1,5 @@
+Isaías Inocêncio dos Santos
+
 # receitascript-compilador
 
 README.md
