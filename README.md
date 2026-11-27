@@ -1,6 +1,5 @@
-Isaías Inocêncio dos Santos
 
-2407953
+Isaías Inocêncio dos Santos
 
 # receitascript-compilador
 
