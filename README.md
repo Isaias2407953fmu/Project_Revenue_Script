@@ -2,4 +2,4 @@ Isaías Inocêncio dos Santos
 
 # receitascript-compilador
 
-RevenueScript.ipynb
+ReceitaScript.ipynb
