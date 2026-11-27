@@ -42,11 +42,6 @@ passo        := 'passo' STR ('usa' ID (',' ID)*)? ('tempo' NUM ID)? ('forno' NUM
 
 ## Como o compilador funciona
 
-```
-texto ─► léxico ─► sintático ─► semântico ─► geração ─┬─► Python
-         tokens     AST          validação             └─► Markdown
-```
-
 | Fase | O que faz | Destaques |
 |---|---|---|
 | **Léxica** | Regex com grupos nomeados transforma o texto em tokens. | Guarda linha e coluna; palavras reservadas ignoram acento. |
