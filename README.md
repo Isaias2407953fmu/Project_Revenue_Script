@@ -139,14 +139,6 @@ O próprio notebook roda **14 testes automatizados** (`unittest`) no Passo 8, co
 - Os valores de `kcal` do exemplo são ilustrativos, não uma tabela nutricional.
 - Não há conversão entre unidades (`xicara` ↔ `ml`), então a escala só multiplica a quantidade.
 
-## Ideias para evoluir
-
-1. Conversão de unidades com tabela de equivalências.
-2. Lista de compras juntando ingredientes de várias receitas.
-3. Passos em paralelo (`enquanto`) e cálculo do caminho crítico de tempo.
-4. Um terceiro backend: HTML, PDF ou JSON.
-5. Relatar vários erros de uma vez.
-
 ## Autor
 
 [@Isaias2407953fmu](https://github.com/Isaias2407953fmu)
